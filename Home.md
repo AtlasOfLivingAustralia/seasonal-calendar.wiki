@@ -14,3 +14,8 @@ I am developing an exercise for Debbie to use in class with the students to star
 
 In the meantime, we can prepare support material for the digital interface part of the project and try to resolve technical issues. Once the info for the calendar is complete, the data entry can take place and the mosaic tile images used to illustrate the different sections. Students will feedback on this process as discussed.
 
+My feeling is that because kids in Wiluna have been working on Martu Seasons for a while they don't need to spend the full year in this case and could come up with a draft in a few weeks (depending on the time the teacher allocates each week). 
+
+As a generic program, the added science activities work really well. We have developed what we call an 'Active Calendar' which is developed over the year, collating (in Wiluna's case) Martu knowledge and Wangka, observations, pictures etc. Which fits in with this model nicely.
+
+Yes is the answer to this from your email below: "From what you have been saying it is best (from an educational/schools context at least) to  have some simpler/hands on exercises to develop up the calendar and seasonal information concepts first, before jumping into the digital interface, where really you need to have the information collated and structured beforehand"
