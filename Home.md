@@ -2,3 +2,9 @@ Welcome to the seasonal-calendar wiki!
 
 Stephanie - will use this to list some of the feedback that get from users
 
+David (remote school context & also using BioCollect):
+I spent time in class with students looking at the Biocollect portal and the ALA. The school's network made it difficult to load pages and for them to display correctly which was unfortunate. At times, the ALA displayed a text only version of the page which effectively made it unusable.
+
+I need to discuss this with the school and look at ways that this can be improved. A colleague at CSIRO suggested a device that can cache large web pages that are accessed by many students, making it easier to load. Are you aware of anything that can reduce bandwidth issues? FYI both ALA and Biocollect worked fine using the Telstra 4G network available in the town. I used my iPad in the end as it was on 4G however there were difficulties displaying the map and entering data as discussed.
+
+My learning when working with the students during this process is that there needs to be lots of background work done to prepare students to enter data. Students need to be familiar with animal and plant ID using field guides, understand the Linnaean classification system so that they can identify species names easily, and be familiar with searching the ALA database to locate species. I think that a bespoke basic field guide using commonly sighted animals/plants from the local area would reduce difficulty for students and allow easy and accurate species reference when searching in Biocollect. I know that this is possible with the ALA and it may be that students can support the development of a two-way local field guide based on ALA info with added Martu knowledge. I am hesitant to introduce the Biocollect portal without that background work and planning. 
