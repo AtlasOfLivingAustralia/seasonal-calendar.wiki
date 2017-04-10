@@ -1,8 +1,9 @@
 Welcome to the seasonal-calendar wiki!
 
-Stephanie - will use this to list some of the feedback that get from users
+**Stephanie - will use this to list some of the feedback that get from users**
 
-David (remote school context & also using BioCollect):
+_`David (remote school context & also using BioCollect):`_
+
 I spent time in class with students looking at the Biocollect portal and the ALA. The school's network made it difficult to load pages and for them to display correctly which was unfortunate. At times, the ALA displayed a text only version of the page which effectively made it unusable.
 
 I need to discuss this with the school and look at ways that this can be improved. A colleague at CSIRO suggested a device that can cache large web pages that are accessed by many students, making it easier to load. Are you aware of anything that can reduce bandwidth issues? FYI both ALA and Biocollect worked fine using the Telstra 4G network available in the town. I used my iPad in the end as it was on 4G however there were difficulties displaying the map and entering data as discussed.
