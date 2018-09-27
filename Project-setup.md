@@ -3,18 +3,24 @@
 1. Clone seasonal-calendar from GitHub
 1. Create an IntelliJ project from existing source
 
-**Run in local DEV environment**
-1. Run profile-service
-1. Create database using `createdb seasonal-calendars`
-1. Create a local.properties file in your seasonal-calendar-api project, with the contents:
-> * flywayUrl=jdbc:postgresql:seasonal-calendars
-> * flywayUsername=[username]
-> * flywayPassword=[password]
-> * flywayBaselineOnMigrate=false
-> * flywayOutOfOrder=false
-1. Run seasonal-calendar-api with `./gradlew run--args "server dev-config.yml"`, you may need to modify settings in `dev-config.yml` 
+### Run applications in local DEV environment
+**1. Run profile-service**
 
-Then in seasonal-calendar-ui
+**2. Run seasonal-calendar-api**
+1. Create database using `createdb seasonal-calendars`
+1. Create a local.properties file in your seasonal-calendar-api folder, with the contents:
+```
+flywayUrl=jdbc:postgresql:seasonal-calendars
+flywayUsername=[username]
+flywayPassword=[password]
+flywayBaselineOnMigrate=false
+flywayOutOfOrder=false
+```
+3. Run seasonal-calendar-api with `./gradlew run--args "server dev-config.yml"`, you may need to modify settings in `dev-config.yml` 
+
+**3. Run seasonal-calendar-ui**
+
+Change to seasonal-calendar-ui folder
 1. nvm install --lts
 1. nvm use --lts
 1. npm install -g @angular/cli
