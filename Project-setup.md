@@ -8,8 +8,8 @@
 1. Create database using `createdb seasonal-calendars`
 1. Create a local.properties file in your seasonal-calendar-api project, with the contents:
 > * flywayUrl=jdbc:postgresql:seasonal-calendars
-> * flywayUsername=postgres
-> * flywayPassword=password
+> * flywayUsername=[username]
+> * flywayPassword=[password]
 > * flywayBaselineOnMigrate=false
 > * flywayOutOfOrder=false
 1. Run seasonal-calendar-api with `./gradlew run--args "server dev-config.yml"`, you may need to modify settings in `dev-config.yml` 
