@@ -6,4 +6,18 @@
 **Run in local DEV environment**
 1. Run profile-service
 1. Create database using `createdb seasonal-calendars`
+1. Create a local.properties file in your seasonal-calendar-api project, with the contents:
+> * flywayUrl=jdbc:postgresql:seasonal-calendars
+> * flywayUsername=postgres
+> * flywayPassword=password
+> * flywayBaselineOnMigrate=false
+> * flywayOutOfOrder=false
 1. Run seasonal-calendar-api with `./gradlew run--args "server dev-config.yml"`, you may need to modify settings in `dev-config.yml` 
+
+Then in seasonal-calendar-ui
+1. nvm install --lts
+1. nvm use --lts
+1. npm install -g @angular/cli
+1. npm install
+1. ng serve
+Note: you may need to edit `src/environments/environment.ts` to change the url for your seasonal-calendar-api
