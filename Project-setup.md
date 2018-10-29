@@ -16,7 +16,7 @@ flywayPassword=[password]
 flywayBaselineOnMigrate=false
 flywayOutOfOrder=false
 ```
-3. Run seasonal-calendar-api with `./gradlew run--args "server dev-config.yml"`, you may need to modify settings in `dev-config.yml` 
+3. Run seasonal-calendar-api with `./gradlew run --args "server dev-config.yml"`, you may need to modify settings in `dev-config.yml` 
 
 **3. Run seasonal-calendar-ui**
 
