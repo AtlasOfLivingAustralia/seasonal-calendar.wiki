@@ -6,6 +6,8 @@
 ### Run applications in local DEV environment
 **1. Run profile-service**
 
+Run profile-service locally or modify `profileServiceBaseUrl` value in dev-config.yml to point to a dev instance.
+
 **2. Run seasonal-calendar-api**
 1. Create database using `createdb seasonal-calendars`
 1. Create a local.properties file in your seasonal-calendar-api folder, with the contents:
